@@ -70,24 +70,30 @@ Use this template for **every** project/issue creation, regardless of input sour
 ## Draft: [Project Name]
 
 ### Summary
+
 [1–2 sentence summary]
 
 ### Project Description
+
 [Clear description for the Linear project]
 
 ### Context
+
 - [Domain, constraints, stakeholders—infer if not explicit]
 
 ### Problem → Solution
+
 **Problem:** [What is being solved]
 **Solution:** [Proposed approach]
 
 ### Issues (ordered, numbered)
+
 1. [Issue title] – [brief description] | priority: [high/medium/low] | labels: [a, b]
 2. [Issue title] – [brief description] | priority: [high/medium/low] | labels: [a, b]
 3. ...
 
 ### Milestones (if applicable)
+
 - **Phase 1:** Issues 1–2
 - **Phase 2:** Issues 3–5
 ```
@@ -152,10 +158,10 @@ After creating items, **ALWAYS print the Linear URL(s)** and output a markdown s
 
 ### Issues Created (X total)
 
-| #   | Title         | Priority | Labels  | ID      | URL              |
-| --- | ------------- | -------- | ------- | ------- | ---------------- |
-| 1   | Issue title   | High     | bug     | ABC-123 | [linear-url]     |
-| 2   | Another issue | Medium   | feature | ABC-124 | [linear-url]     |
+| #   | Title         | Priority | Labels  | ID      | URL          |
+| --- | ------------- | -------- | ------- | ------- | ------------ |
+| 1   | Issue title   | High     | bug     | ABC-123 | [linear-url] |
+| 2   | Another issue | Medium   | feature | ABC-124 | [linear-url] |
 
 ### Linear URLs (copy these)
 
